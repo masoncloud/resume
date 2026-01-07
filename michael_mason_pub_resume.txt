@@ -1,0 +1,118 @@
+MICHAEL MASON
+Automation and InfraSec Manager
+
+vfw4life@gmail.com
++13237020290
+https://www.linkedin.com/in/masoncloud
+Burbank, California, 91504, United States
+
+Experience
+======
+Automation and InfraSec Manager
+Widney LLC
+07/2018 - 12/2024
+Remote, CA, United States
+ - Increased operational efficiency by 90% implementing automation using Terraform via Infrastructure as Code (IaC) for StrongBlock.com and Merom.AI.
+
+Infrastructure Automation Engineer
+BlockOne
+01/2018 - 07/2018
+Remote, CA, United States
+ - Spearheaded the implementation of a robust CI/CD pipeline leveraging Jenkins and Git, leading a skilled DevOps team to achieve a 75% reduction in deployment cycle times.
+ - Boosted app performance by 30% by optimizing Docker containers and deploying Kubernetes.
+
+Cloud Infrastructure Specialist
+TeenSafe
+08/2016 - 01/2018
+Santa Monica, CA, United States
+ - Refined deployment efficiency by {30%} by automating AWS infrastructure using Terraform.
+ - Led strategic transition to Docker for containerized apps, optimizing dev, test, and production environments.
+
+Development Operations (DevOps) Engineer
+Warner Bros
+08/2015 - 08/2016
+Burbank, CA, United States
+ - Installed and maintained Confluence for a 20-member DevOps team, fostering collaboration and knowledge sharing across the entire group.
+ - Developed sophisticated automated configurations using Terraform templates to provision robust AWS infrastructure, including instances, ELBS, RDS, and Security Groups.
+
+Cloud/Red Hat Administrator
+SAG-AFTRA
+10/2013 - 08/2015
+Los Angeles, United States
+ - Expert in Microsoft Azure (Cloud) and Linux systems management, including RedHat Satellite, Apache, MySQL, Tomcat, WebLogic, VMWare, SAN Storage, Veritas NetBackup, NFS, LDAP, DNS, Git, SNMP Management, and administering Drupal.
+ - Maintaining the Development, Test, and Production Linux server infrastructure environments.
+
+Linux Systems Administrator
+Huge
+08/2012 - 10/2013
+Los Angeles, United States
+ - Administered Confluence and JIRA for support of the DevOps department to ensure communications and progress of all projects, working closely with Project Managers and Directors to hand off information for scrums.
+ - Set up and monitored dashboards of all current JIRA projects to ensure each team lead had all employees with proper security and collaboration within each team's workflow, ensuring the best possible agile environment.
+ - Managed and configured Dell switches in-order to enable and disable NIC data ports within each office space.
+ - Performed network analysis of data traffic while utilizing Wireshark, Snort, and Tripwire.
+
+Government Agencies: U.S. Contractor for the following entities below;
+Department of State, Defense Intelligence Agency, FBI & U.S. Army Reserve
+1998 - 2008
+Washington DC, United States
+ - Secured {5} classified projects with TS/SCI security clearance, ensuring compliance and safeguarding sensitive information.
+
+
+Summary
+======
+To leverage over two decades of experience in Automation and Infrastructure Security to lead enterprise-wide IT initiatives that enhance operational efficiency, strengthen cybersecurity posture, and drive digital transformation.
+
+Favorite Quote: "If you want a job done - and done right - hire a veteran." - President Obama #SOTU
+
+
+Experience
+======
+Military Police 95B/31B
+U.S. Army Reserves
+02/1995 - 02/2008
+United states
+Det. 1, 363rd & 314th Military Company(s)
+ - 5-point veterans' preference status
+
+
+CREDENTIALS AND CERTS
+======
+QUALIFIED DoD Law Enforcement Officer
+DEPARTMENT OF THE ARMY
+
+MILITARY AWARDS:
+
+Army Commendation MedalArmy Achievement Medal (2nd Award)Army Reserve Components Achievement MedalNational Defense Service Medal (2nd Award)5-point veterans' preference statusArmed Forces Reserve Medal w/M DeviceArmy Service RibbonArmy Reserve Components Overseas Training Ribbon (3rd Award)
+
+
+IT Certs of Continuing Education
+https://github.com/masoncloud/certs
+
+
+Education
+======
+Diploma, U.S. Army Military Police School
+Department of the Army
+06/1996 - 09/1996
+FT McClellan, Alabama
+
+Diploma, Enterprise Network Professional
+Stratford University
+09/1999 - 05/2001
+Falls Church, Virginia
+
+
+Achievements
+======
+Cost Reduction Achievement
+Reduced infrastructure costs by 20% through strategic initiatives.
+
+Infrastructure Automation Success
+Achieved 90% automation using Terraform and AWS CloudFormation.
+
+Rapid Incident Response
+Cut incident response time by 40% with enhanced monitoring solutions.
+
+U.S. Army Reserves
+5-point Veteran Preference Status
+
